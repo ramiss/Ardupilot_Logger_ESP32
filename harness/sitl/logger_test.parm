@@ -1,0 +1,26 @@
+# ArduPlane SITL parameters for the logger end-to-end test.
+# Mirrors the recommended flight setup (README). NOTE: in SITL the simulated
+# GPS lives on SERIAL3, so here the logger uses SERIAL4 (on the F4Wing Mini it
+# is SERIAL3 = UART4). SERIAL1/2 are disabled so the logger port is still the
+# 2nd MAVLink channel (MAV2_*), as on the real plane where only USB and the
+# logger UART run MAVLink.
+SERIAL1_PROTOCOL  -1
+SERIAL2_PROTOCOL  -1
+SERIAL4_PROTOCOL  2
+SERIAL4_BAUD      115
+# 3 = file + MAVLink: SITL also writes its own log, for comparison
+LOG_BACKEND_TYPE  3
+LOG_MAV_RATEMAX   10
+LOG_DISARMED      0
+LOG_FILE_DSRMROT  1
+LOG_BITMASK       11062
+MAV2_RAW_SENS     2
+MAV2_EXT_STAT     2
+MAV2_RC_CHAN      5
+MAV2_RAW_CTRL     0
+MAV2_POSITION     2
+MAV2_EXTRA1       10
+MAV2_EXTRA2       5
+MAV2_EXTRA3       2
+MAV2_PARAMS       0
+MAV2_ADSB         0

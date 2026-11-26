@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+sim_sd/
+sitl_out/
+__pycache__/
+*.pyc

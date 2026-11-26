@@ -1,0 +1,9 @@
+{
+  "name": "mavlink_c",
+  "version": "2.0.0",
+  "description": "Official MAVLink v2 C headers (mavgen) for the ardupilotmega dialect, from ArduPilot Plane-4.7.2. Header-only, vendored.",
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": { "includeDir": "src", "srcDir": "src", "srcFilter": ["-<*>"] }
+}
